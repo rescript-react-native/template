@@ -31,6 +31,28 @@ npm run android
 npm run ios
 ```
 
+iOS dependencies are managed with Swift Package Manager: you don't need to run
+`pod install`. When you add or remove a native library, the next iOS build picks up
+the change. To refresh the setup by hand:
+
+```sh
+npx react-native spm update
+```
+
+If `init` printed a warning that the Swift Package Manager setup failed, run:
+
+```sh
+npx react-native spm add --deintegrate
+```
+
+To use CocoaPods instead, create the app with `--skip-spm`, or switch an existing one:
+
+```sh
+npx react-native spm deinit
+bundle install
+cd ios && bundle exec pod install
+```
+
 Edit `src/App.res` to change the UI. Docs:
 [ReScript React Native](https://rescript-react-native.github.io/).
 

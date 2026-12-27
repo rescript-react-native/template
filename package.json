@@ -1,7 +1,7 @@
 {
   "name": "@rescript-react-native/template",
   "description": "React Native template for applications developed with ReScript.",
-  "version": "0.84.0",
+  "version": "0.89.0",
   "publishConfig": {
     "access": "public"
   },

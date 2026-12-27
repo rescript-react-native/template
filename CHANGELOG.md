@@ -1,5 +1,17 @@
 # Changelog of `@rescript-react-native/template`
 
+## 0.89.0 - Unreleased
+
+Updated for
+
+- react-native 0.89 and react 19.3
+- rescript-react-native 0.89
+- @react-native-community/cli 21
+- iOS: Swift Package Manager by default (CocoaPods with `--skip-spm`), `SceneDelegate`
+- Android: SDK 37, NDK 28, Kotlin 2.3, Gradle 9.4, edge-to-edge enabled
+- Jest preset moved to `@react-native/jest-preset`
+- `res:watch` uses `rescript watch`
+
 ## 0.84.0 - 2026-09-15
 
 Updated for

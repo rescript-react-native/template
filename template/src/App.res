@@ -2,7 +2,7 @@
  * Sample React Native App
  * https://github.com/facebook/react-native
  *
- * Converted from the React Native Community template App.tsx (0.84)
+ * Converted from the React Native Community template App.tsx (0.89)
  */
 
 open ReactNative
