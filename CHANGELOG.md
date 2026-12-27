@@ -1,6 +1,6 @@
 # Changelog of `@rescript-react-native/template`
 
-## 0.89.0 - Unreleased
+## 0.89.0 - 2026-12-27
 
 Updated for
 
